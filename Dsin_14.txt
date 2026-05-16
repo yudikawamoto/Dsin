@@ -1,0 +1,22 @@
+14) Um cliente solicitou a alteração em uma rotina de cadastro de produtos, para que
+alguns campos obrigatórios na tela (código da categoria, descrição detalhada e grupo
+do produto) passem a ser opcionais de modo a agilizar o cadastro. Ao receber a
+demanda você realizou a análise e as alterações no sistema, sendo disponibilizada
+nova versão aos clientes. Quarenta dias após a disponibilização, alguns clientes
+entraram em contato com o suporte relatando divergência nas quantidades dos
+produtos em alguns relatórios do sistema.
+A) Que análise você faria para auxiliar o setor de suporte no atendimento do
+cliente?
+    Nesse caso, eu analisaria todos os casos reportados pelo suporte para identificar os cenários em que o erro estão ocorrendo.
+    Em seguida, verificaria se os produtos cadastrados possuem todos os campos preenchidos corretamente,
+    principalmente os campos que deixaram de ser obrigatórios após a alteração.
+    Também analisaria os logs e o processo de criação dos produtos para validar se as 
+    informações estão sendo gravadas corretamente no sistema e no banco de dados.
+
+B) Qual o diagnóstico sobre o possível problema? E quais ações devem ser
+tomadas para resolver o problema?
+    Nesse caso, eu diagnosticaria que o problema poderia estar relacionado à alteração dos campos obrigatórios, 
+    fazendo com que alguns produtos fossem cadastrados com informações incompletas.
+    A partir disso, eu realizaria uma investigação junto ao time para identificar
+    a causa exata da inconsistência e executaria uma série de testes e validações para verificar 
+    quais campos ausentes poderiam estar impactando os relatórios do sistema.

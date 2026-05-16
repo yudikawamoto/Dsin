@@ -1,0 +1,29 @@
+Nome: Pedro Henrique Yudi Kawamoto
+Data: 16/05/2026
+Hora Início: 14hrs
+Hora Entrega: 17hr50min
+Tempo Máximo de Duração: 4 Horas
+Interesse em qual(is) Vaga(s)
+( ) Estágio em Desenvolvimento
+(x) Desenvolvedor de Software Junior
+( ) Desenvolvedor de Software Pleno
+( ) Desenvolvedor de Software Sênior
+Você avalia seus conhecimentos nos seguintes temas, como:
+A – Possui experiência em Desenvolvimento Web? Caso afirmativo, especifique
+a(s) linguagem(ns) e descreva sua experiência.
+    Sim. Nesse caso, Nesse caso eu apresento um pouco de experiência, trabalhei como desenvolvedor front-end por 1 ano e meio. 
+    As tecnologias que eu trabalhei foram com biblioteca React (utilizando Vite) e,
+    em um outro projeto, utilizei o framework Next.js. No primeiro projeto, usei bastante a biblioteca Material-UI para componentes junto com CSS Modules.
+    Já no projeto em Next.js, usamos o shadcn para os componentes e Tailwind CSS para a estilização.
+
+B – Possui experiência em Desenvolvimento Desktop? Caso afirmativo,
+especifique a(s) linguagem(ns) e descreva sua experiência.
+    pouca experiência
+
+C – Possui experiência em Desenvolvimento Mobile? Caso afirmativo, especifique
+a(s) linguagem(ns) e descreva sua experiência.
+    pouca experiência, nesse caso seria com flutter
+
+D – Possui experiência em Banco de Dados? Caso afirmativo, especifique o(s)
+banco(s) e descreva sua experiência.
+    pouca experiencia tbm 

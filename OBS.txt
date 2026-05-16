@@ -1,0 +1,2 @@
+aqui eu instalei uma lib para usarmos para inserir dados dos exercicios
+    npm install readline-sync

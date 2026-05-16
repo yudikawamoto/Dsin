@@ -1,0 +1,18 @@
+10) Considerando o seguinte DER (Diagrama Entidade Relacionamento):
+Onde: NN= NOT NULL.
+A) É correto afirmar que o relacionamento entre as tabelas CDCLIENTE e
+CDFUNCIONARIO é:
+[ ] 1:0 (Um para nenhum)
+[ ] 1:N (Um para muitos)
+[ ] N:1 (Muitos para um)
+[ x ] M:N (Muitos para Muitos)
+[ ] 0:N (Zero a muitos)
+B) Assinale com X as afirmações corretas:
+[ x ] Um cliente pode ser atendido somente uma vez e nunca mais ser
+atendido;
+[ ] Um atendimento nunca pode acontecer sem uma data e hora;
+[ ] Um funcionário pode atender um cliente que não possua um nome
+cadastrado;
+[ x ] Um cliente pode estar cadastrado e não ter nenhum atendimento;
+[ x ] Todo atendimento requer que exista um cliente e um funcionário
+cadastrado previamente.

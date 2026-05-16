@@ -1,0 +1,19 @@
+13) Um cliente importante da empresa entrou em contato com nosso time de
+atendimento, solicitando três novos relatórios a serem utilizados em uma reunião de
+fechamento mensal que ocorrerá daqui a 15 dias. O time responsável pelo produto
+definiu um prazo de 10 dias para disponibilização dos relatórios. A solicitação chegou
+para que você desenvolvesse os 3 relatórios dentro do prazo fornecido ao cliente. Você
+finalizou o primeiro relatório em 6 dias. Considerando que os dois próximos relatórios
+são de complexidade similar ao primeiro, e que o setor de teste necessita de 3 dias
+para o teste das rotinas, quais ações você tomaria para realizar a entrega?
+
+    Percebendo que levei 6 dias para finalizar o primeiro relatório, eu conversaria com meu líder para explicar a situação e alinhar
+    alternativas para garantir a entrega dentro do prazo.
+     Entre as ações que eu tomaria, estariam:
+        - priorizar os dados e funcionalidades mais importantes dos relatórios;
+        - pedir apoio de outro desenvolvedor para dividir as tarefas;
+        - trabalhar junto da equipe de testes para agilizar as validações conforme cada relatório fosse sendo finalizado;
+        - reutilizar componentes e estruturas já criadas no primeiro relatório para acelerar os próximos.
+    Também utilizaria ferramentas de IA para auxiliar no desenvolvimento e otimizar partes do processo,
+    sempre de forma controlada e validando todas as informações antes da entrega.
+    Dessa forma, eu buscaria garantir uma entrega com qualidade, dentro do prazo e mantendo uma comunicação transparente com a equipe.
